@@ -46,7 +46,7 @@ Fetch, cache and update data in React applications without touching any "global 
 - Simple & Familiar
 - Powerful & Configurable
 
-[Read more.](https://react-query.tanstack.com/)
+[Read more.](https://tanstack.com/query/latest)
 
 ## React Router
 
